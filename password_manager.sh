@@ -62,4 +62,4 @@ do
  esac
 done
 
-#github flow
+#GitHub Flow
